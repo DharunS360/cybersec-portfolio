@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T13:35:49.502172+00:00",
+  "lastUpdated": "2026-12-31T22:54:36.996017+00:00",
   "source": "abuse.ch",
   "feeds": [
     "feodo_tracker",
@@ -37,9 +37,9 @@
       "city": "London",
       "lat": 51.5074,
       "lng": -0.1278,
-      "type": "Phishing",
-      "severity": "MED",
-      "color": "#ff9500"
+      "type": "Botnet",
+      "severity": "HIGH",
+      "color": "#ff3b3b"
     },
     {
       "ip": "178.62.3.223",
@@ -48,9 +48,9 @@
       "city": "Kyiv",
       "lat": 50.4501,
       "lng": 30.5234,
-      "type": "Phishing",
-      "severity": "MED",
-      "color": "#ff9500"
+      "type": "Malware C2",
+      "severity": "CRIT",
+      "color": "#a855f7"
     },
     {
       "ip": "27.133.154.218",
